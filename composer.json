@@ -1,0 +1,21 @@
+{
+    "name": "usurio/visual_system",
+    "description": "Sistema de precificação, orçamentos e financeiro (contas a pagar/receber) para pequenos negócios.",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Usurio\\VisualSystem\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Arthur",
+            "email": "arthurdev.ads@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*"
+    }
+}
